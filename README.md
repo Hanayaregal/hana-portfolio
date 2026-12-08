@@ -4,7 +4,7 @@ Welcome to my personal portfolio! This website showcases my background, technica
 
 ## 🌐 Live Portfolio
 
-**Visit my portfolio:** [Hana Yaregal Portfolio](https://hana-portfolio.vercel.app/)
+**Visit my portfolio:** [Hana Yaregal Portfolio](https://hana-portfolio-nine.vercel.app/)
 
 ## 👩‍💻 About Me
 
